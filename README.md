@@ -1,8 +1,8 @@
 # Log Redactor — mask keys, emails, and cards without touching anything else
 
-[![Build](https://img.shields.io/github/actions/workflow/status/kampungamanah/log-redactor-b24/ci.yml?style=flat-square)](https://github.com/kampungamanah/log-redactor-b24/actions)
-[![License: MIT](https://img.shields.io/github/license/kampungamanah/log-redactor-b24?style=flat-square)](LICENSE)
-[![Repo size](https://img.shields.io/github/repo-size/kampungamanah/log-redactor-b24?style=flat-square)](https://github.com/kampungamanah/log-redactor-b24)
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/kampungamanah/log-redactor-b24/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f/kampungamanah/log-redactor-b24/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f)
 
 Logs are where secrets go to be copied forever. A support engineer
 pastes a trace into a ticket, the trace carries a live API key, an
